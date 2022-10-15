@@ -9,4 +9,4 @@ public class ExampleListener implements Listener {
     }
 }
 ```
-More information on: [https://javadocs.angelillo15.es/javadocs/ram-limit-restart/es/angelillo15/rlr/api/bukkit/events/LimitReachedEvent.html](https://javadocs.angelillo15.es/javadocs/ram-limit-restart/es/angelillo15/rlr/api/bukkit/events/LimitReachedEvent.html)
+More information [here](https://javadocs.angelillo15.es/javadocs/ram-limit-restart/es/angelillo15/rlr/api/bukkit/events/LimitReachedEvent.html)
